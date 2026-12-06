@@ -77,6 +77,34 @@ a:hover {
   text-decoration: none;
 }
 
+.service-table table {
+  margin-bottom: 0;
+  border-color: color-mix(in srgb, var(--heading-color), transparent 85%);
+}
+
+.service-table th,
+.service-table td {
+  padding: 1rem;
+}
+
+.services-list {
+  line-height: 1.9;
+  padding-left: 1.25rem;
+}
+
+.media-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 6px;
+  background: var(--surface-color);
+}
+
+.audio-player {
+  width: 100%;
+  max-width: 640px;
+}
+
 h1,
 h2,
 h3,
