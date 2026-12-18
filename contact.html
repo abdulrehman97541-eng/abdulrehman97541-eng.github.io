@@ -142,35 +142,69 @@
 
         </div>
 
-        <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="600">
+        <form id="contact-form" action="forms/contact.php" method="post" class="php-email-form custom-contact-form" data-aos="fade-up" data-aos-delay="600" novalidate>
           <div class="row gy-4">
 
             <div class="col-md-6">
-              <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+              <label for="first-name">First name</label>
+              <input type="text" id="first-name" name="firstName" class="form-control" placeholder="John" required>
+              <small class="field-error" data-error-for="firstName"></small>
             </div>
 
-            <div class="col-md-6 ">
-              <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+            <div class="col-md-6">
+              <label for="last-name">Last name</label>
+              <input type="text" id="last-name" name="lastName" class="form-control" placeholder="Smith" required>
+              <small class="field-error" data-error-for="lastName"></small>
+            </div>
+
+            <div class="col-md-6">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" class="form-control" placeholder="john.smith@mail.to" required>
+              <small class="field-error" data-error-for="email"></small>
+            </div>
+
+            <div class="col-md-6">
+              <label for="phone">Phone number</label>
+              <input type="tel" id="phone" name="phone" class="form-control" placeholder="+370 6xx xxxxx" maxlength="14" inputmode="numeric" required>
+              <small class="field-error" data-error-for="phone"></small>
             </div>
 
             <div class="col-md-12">
-              <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+              <label for="address">Address</label>
+              <input type="text" id="address" name="address" class="form-control" placeholder="Vilnius, Lithuania" required>
+              <small class="field-error" data-error-for="address"></small>
             </div>
 
-            <div class="col-md-12">
-              <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+            <div class="col-md-4">
+              <label for="rating-web">Web development rating (1-10)</label>
+              <input type="number" id="rating-web" name="ratingWeb" class="form-control" min="1" max="10" placeholder="1-10" required>
+              <small class="field-error" data-error-for="ratingWeb"></small>
+            </div>
+
+            <div class="col-md-4">
+              <label for="rating-programming">Programming rating (1-10)</label>
+              <input type="number" id="rating-programming" name="ratingProgramming" class="form-control" min="1" max="10" placeholder="1-10" required>
+              <small class="field-error" data-error-for="ratingProgramming"></small>
+            </div>
+
+            <div class="col-md-4">
+              <label for="rating-ai">Artificial intelligence rating (1-10)</label>
+              <input type="number" id="rating-ai" name="ratingAI" class="form-control" min="1" max="10" placeholder="1-10" required>
+              <small class="field-error" data-error-for="ratingAI"></small>
             </div>
 
             <div class="col-md-12 text-center">
-              <div class="loading">Loading</div>
-              <div class="error-message"></div>
-              <div class="sent-message">Your message has been sent. Thank you!</div>
-
-              <button type="submit">Send Message</button>
+              <button type="submit" id="submit-form" disabled>Submit Form</button>
+              <button type="button" id="clear-form" class="clear-form-button">Clear Form</button>
             </div>
 
           </div>
         </form><!-- End Contact Form -->
+
+        <section id="form-result" class="form-result" aria-live="polite" hidden>
+          <h3>Submitted Form Data</h3>
+          <div id="form-result-values"></div>
+        </section>
 
       </div>
 
@@ -224,6 +258,7 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/custom.js"></script>
 
 </body>
 
