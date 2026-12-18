@@ -693,6 +693,23 @@ ul.services-list ul li::before {
   color: var(--custom-accent);
 }
 
+.skill-status-select {
+  width: 100%;
+  min-height: 38px;
+  margin-top: 10px;
+  border: 1px solid #4b7185;
+  border-radius: 8px;
+  background: #09111f;
+  color: #edf7ff;
+  padding: 7px 9px;
+  font-size: 0.82rem;
+}
+
+.skill-status-select:focus {
+  border-color: var(--custom-accent);
+  outline: 2px solid rgba(94, 234, 212, 0.16);
+}
+
 /* Laboratory 10 complementary animations */
 .services-animated {
   background: linear-gradient(135deg, #0b1a2d, #163b4c, #432d62, #0b1a2d);

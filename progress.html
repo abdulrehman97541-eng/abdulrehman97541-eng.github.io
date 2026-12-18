@@ -79,31 +79,31 @@
             <span class="summary-icon"><i class="bi bi-layers"></i></span>
             <div>
               <small>Total XP</small>
-              <strong>325 XP</strong>
+              <strong id="total-xp">105 XP</strong>
             </div>
           </article>
           <article class="xp-summary-card">
             <span class="summary-icon"><i class="bi bi-star"></i></span>
             <div>
               <small>Level</small>
-              <strong>Level 4</strong>
+              <strong id="current-level">Level 2</strong>
             </div>
           </article>
           <article class="xp-summary-card">
             <span class="summary-icon"><i class="bi bi-trophy"></i></span>
             <div>
               <small>Rank</small>
-              <strong>Professional</strong>
+              <strong id="current-rank">Trainee</strong>
             </div>
           </article>
 
           <article class="xp-progress-card">
             <div class="xp-progress-title">
-              <strong>Professional Level Progress</strong>
-              <span>325 / 300 XP</span>
+              <strong id="level-progress-label">Trainee Level Progress</strong>
+              <span id="level-progress-text">105 / 150 XP</span>
             </div>
-            <div class="xp-progress-track" role="progressbar" aria-label="Experience progress" aria-valuemin="0" aria-valuemax="325" aria-valuenow="325">
-              <div class="xp-progress-fill"></div>
+            <div class="xp-progress-track" role="progressbar" aria-label="Experience progress" aria-valuemin="0" aria-valuemax="150" aria-valuenow="55">
+              <div class="xp-progress-fill" id="xp-progress-fill" style="width:55%"></div>
             </div>
           </article>
         </div>
@@ -111,60 +111,16 @@
         <aside class="progress-statistics" aria-label="Skill statistics">
           <h3>Skill Statistics</h3>
           <div class="progress-stat-grid">
-            <article><i class="bi bi-list-check"></i><div><small>Total Skills</small><strong>8</strong></div></article>
-            <article><i class="bi bi-check-circle"></i><div><small>Completed Skills</small><strong>3</strong></div></article>
-            <article><i class="bi bi-pie-chart"></i><div><small>Completion Rate</small><strong>38%</strong></div></article>
+            <article><i class="bi bi-list-check"></i><div><small>Total Skills</small><strong id="total-skills">8</strong></div></article>
+            <article><i class="bi bi-check-circle"></i><div><small>Completed Skills</small><strong id="completed-skills">3</strong></div></article>
+            <article><i class="bi bi-pie-chart"></i><div><small>Completion Rate</small><strong id="completion-rate">38%</strong></div></article>
           </div>
         </aside>
 
         <h3 class="kanban-heading">Skill Kanban Board</h3>
         <p class="kanban-description">Learning goals organized by current status.</p>
 
-        <div class="skill-kanban">
-          <section class="kanban-column planned">
-            <header><span><i class="bi bi-calendar3"></i> Planned</span><b>2 skills</b></header>
-            <article class="skill-card">
-              <div class="skill-card-title"><i class="bi bi-braces"></i><strong>JavaScript Fundamentals</strong></div>
-              <div class="skill-card-meta"><span>Planned</span><b>50 XP</b></div>
-            </article>
-            <article class="skill-card">
-              <div class="skill-card-title"><i class="bi bi-phone"></i><strong>Responsive Design</strong></div>
-              <div class="skill-card-meta"><span>Planned</span><b>40 XP</b></div>
-            </article>
-          </section>
-
-          <section class="kanban-column in-progress">
-            <header><span><i class="bi bi-arrow-repeat"></i> In Progress</span><b>3 skills</b></header>
-            <article class="skill-card">
-              <div class="skill-card-title"><i class="bi bi-code-square"></i><strong>HTML Structure</strong></div>
-              <div class="skill-card-meta"><span>In Progress</span><b>30 XP</b></div>
-            </article>
-            <article class="skill-card">
-              <div class="skill-card-title"><i class="bi bi-palette"></i><strong>CSS Layout</strong></div>
-              <div class="skill-card-meta"><span>In Progress</span><b>45 XP</b></div>
-            </article>
-            <article class="skill-card">
-              <div class="skill-card-title"><i class="bi bi-robot"></i><strong>AI Fundamentals</strong></div>
-              <div class="skill-card-meta"><span>In Progress</span><b>55 XP</b></div>
-            </article>
-          </section>
-
-          <section class="kanban-column completed">
-            <header><span><i class="bi bi-check2-circle"></i> Completed</span><b>3 skills</b></header>
-            <article class="skill-card">
-              <div class="skill-card-title"><i class="bi bi-code"></i><strong>C++ Programming</strong></div>
-              <div class="skill-card-meta"><span>Completed</span><b>60 XP</b></div>
-            </article>
-            <article class="skill-card">
-              <div class="skill-card-title"><i class="bi bi-bar-chart"></i><strong>MATLAB Analysis</strong></div>
-              <div class="skill-card-meta"><span>Completed</span><b>25 XP</b></div>
-            </article>
-            <article class="skill-card">
-              <div class="skill-card-title"><i class="bi bi-git"></i><strong>Git Version Control</strong></div>
-              <div class="skill-card-meta"><span>Completed</span><b>20 XP</b></div>
-            </article>
-          </section>
-        </div>
+        <div class="skill-kanban" id="skill-kanban"></div>
       </div>
     </section>
   </main>
@@ -189,6 +145,7 @@
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
   <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/progress.js"></script>
 </body>
 
 </html>
